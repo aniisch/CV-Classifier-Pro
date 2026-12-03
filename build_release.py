@@ -26,7 +26,7 @@ def run_command(cmd, cwd=None, shell=True):
 
 def build():
     print("=" * 60)
-    print("BUILD RELEASE - CV Classifier Pro v3.5.0")
+    print("BUILD RELEASE - CV Classifier Pro v3.5.1")
     print("=" * 60)
 
     root = Path(__file__).parent
