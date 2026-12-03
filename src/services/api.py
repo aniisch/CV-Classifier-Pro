@@ -1,3 +1,11 @@
+import sys
+
+# Windows consoles/pipes default to cp1252: a print() of a filename with
+# characters like "ć" would otherwise raise UnicodeEncodeError and fail a batch.
+for _stream in (sys.stdout, sys.stderr):
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+
 from fastapi import FastAPI, HTTPException, Depends, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import Response

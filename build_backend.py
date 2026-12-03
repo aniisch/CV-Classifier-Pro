@@ -38,6 +38,10 @@ else:
 
 sys.path.insert(0, base_path)
 
+for _s in (sys.stdout, sys.stderr):
+    if hasattr(_s, 'reconfigure'):
+        _s.reconfigure(encoding='utf-8', errors='replace')
+
 # Importer et creer les tables de la base de donnees
 from src.database.database import engine
 from src.database.models import Base
