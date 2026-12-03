@@ -24,6 +24,7 @@ module.exports = {
       /^\/build_release\.py$/,
       /^\/build_backend\.py$/,
       /^\/build_checks\.py$/,
+      /^\/__pycache__/,
       /^\/data/,
       /^\/tests/,
       /^\/\.github/,
