@@ -1,6 +1,6 @@
 {
   "name": "cv-classifier-pro",
-  "version": "3.5.0",
+  "version": "3.5.1",
   "description": "Application desktop pour analyser et classifier des CVs",
   "private": true,
   "main": "electron/main.js",
